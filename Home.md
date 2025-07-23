@@ -8,3 +8,5 @@ feature
 issue
 
 exception
+
+We are still making wiki
