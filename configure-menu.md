@@ -5,7 +5,7 @@ default press "o" to open configure menu
 
 ---
 
-![image of mod configure menu](https://ibb.co/JFbrKCjj)
+![image of mod configure menu](https://i.ibb.co/qF4mdxYY/Screen-Shot-2025-07-31-at-9-36-17-PM.png)
 
 ## setting items in configure menu
 ### additional player damage
