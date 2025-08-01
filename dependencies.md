@@ -1,0 +1,2 @@
+- cloth-config: The mod requested [cloth-config](https://modrinth.com/mod/cloth-config) to make a configure menu.
+- modmenu: [modmenu](https://modrinth.com/mod/modmenu) is optional for the mod, if you install it, you can access the configure menu by that.
